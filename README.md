@@ -30,4 +30,4 @@ A minimal web application that displays a new quote at the click of a button. Bu
 ```
 
 
-[Ankit Chauhan](https://github.com/ankitchauhan-001)
+[Ankit Chauhan](https://github.com/ankitChauhan-001)
