@@ -2,7 +2,7 @@
 
 A minimal web application that displays a new quote at the click of a button. Built with HTML, CSS and JavaScript as a revision project, it grew from a simple list of quotes into a small exercise in APIs, error handling and clean design.
 
-**Live demo:** [add link here]
+**Live demo:** [https://ankitchauhan-001.github.io/quote-generator/]
 Click the preview below to open the app.
 
 <p align="center">
